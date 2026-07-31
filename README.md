@@ -28,7 +28,7 @@
 - Microsoft SQL Server and Oracle PL/SQL database management
 - Microsoft Office Suite: Word, Excel, PowerPoint, Outlook, OneNote, OneDrive, Teams, Azure DevOps
 - Windows Server 2016 to 2022
-  - Active Directory / LDAP user, group and container management\
+  - Active Directory / LDAP user, group and container management
 - Web Services
   - RESTful HTTP services (via ASP.NET Web API)
   - XML SOAP Services
