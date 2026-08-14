@@ -2,7 +2,7 @@
 
 ## 👨 Who am I?
 - 🔮 My name is Marc-André Aumont
-- 🧍 23-year-old junior software developer enthusiast
+- 🧍 23-year-old junior software developer and computer enthusiast
 - 💻 Loves building software and utilities
 - 🪗 Big "Weird Al Yankovic" enjoyer!
 
