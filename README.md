@@ -17,20 +17,24 @@
   - Entreprise-level web software
   - Entity Framework Core and ADO.NET
   - Blazor🔥and Razor
-  - Visual Studio and JetBrains Rider as my main IDEs
+  - JetBrains Rider
+  - Visual Studio
 - Java
-- HTML, CSS, and JavaScript
+- HTML, CSS, and JavaScript/TypeScript
   - Vanilla and React ⚛️
+  - JetBrains WebStorm
   - Visual Studio Code
 - PHP
 - Python
 - PowerShell scripting: always making small utilities for my own use cases, but I find value in them.
 - Microsoft SQL Server and Oracle PL/SQL database management
-- Microsoft Office Suite: Word, Excel, PowerPoint, Outlook, OneNote, OneDrive, Teams, Azure DevOps
+- Microsoft Office Suite: Word, Excel, PowerPoint, Outlook, OneNote, OneDrive
+- Git, and TFS for version control
+- Azure DevOps, Agile, Scrum for development methodologies and environments
 - Windows Server 2016 to 2022
   - Active Directory / LDAP user, group and container management
 - Web Services
-  - RESTful HTTP services (via ASP.NET Web API)
+  - RESTful HTTP services (via ASP.NET Core Web API)
   - XML SOAP Services
 
 ## 📫 How to reach me
