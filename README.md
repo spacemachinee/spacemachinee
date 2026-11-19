@@ -2,7 +2,7 @@
 
 ## 👨 Who am I?
 - 🔮 My name is Marc-André Aumont
-- 🧍 23-year-old junior software developer and computer enthusiast
+- 🧍 24-year-old junior software developer and computer enthusiast
 - 💻 Loves building software and utilities
 - 🪗 Big "Weird Al Yankovic" enjoyer!
 
@@ -17,12 +17,13 @@
   - Entreprise-level web software
   - Entity Framework Core and ADO.NET
   - Blazor🔥and Razor
-  - JetBrains Rider
-  - Visual Studio
+  - JetBrains Rider (formely)
+  - Visual Studio (occasionally)
+  - Visual Studio Code
 - Java
 - HTML, CSS, and JavaScript/TypeScript
   - Vanilla and React ⚛️
-  - JetBrains WebStorm
+  - JetBrains WebStorm (formely)
   - Visual Studio Code
 - PHP
 - Python
