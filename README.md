@@ -1,4 +1,4 @@
-## Hi there! 👋 I am spacemachinee 🔮
+## Hi there! 👋 I am Space Machine 🔮
 
 ## 👨 Who am I?
 - 🔮 My name is Marc-André Aumont
