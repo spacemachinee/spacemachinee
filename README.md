@@ -18,17 +18,18 @@
   - Entity Framework Core and ADO.NET
   - Blazor🔥and Razor
   - JetBrains Rider (formely)
-  - Visual Studio (occasionally)
+  - Visual Studio (when needed)
   - Visual Studio Code
 - Java
 - HTML, CSS, and JavaScript/TypeScript
-  - Vanilla and React ⚛️
+  - Vanilla, React/React Native ⚛️
+  - Expo
   - JetBrains WebStorm (formely)
   - Visual Studio Code
 - PHP
 - Python
 - PowerShell scripting: always making small utilities for my own use cases, but I find value in them.
-- Microsoft SQL Server and Oracle PL/SQL database management
+- Microsoft SQL Server, Oracle PL/SQL, and MariaDB database management
 - Microsoft Office Suite: Word, Excel, PowerPoint, Outlook, OneNote, OneDrive
 - Git, and TFS for version control
 - Azure DevOps, Agile, Scrum for development methodologies and environments
